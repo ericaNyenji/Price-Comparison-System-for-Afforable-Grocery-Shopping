@@ -1,0 +1,75 @@
+/* Deals Section Styles */
+.deals-section {
+    margin-top: 3rem;
+    padding-top: 1rem;
+    border-top: 1px solid #eee;
+  }
+  
+  .deals-section h2 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .deal-card {
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .deal-card::before {
+    content: "DEAL";
+    position: absolute;
+    top: 10px;
+    right: -30px;
+    background-color: #ff5722;
+    color: white;
+    padding: 5px 30px;
+    transform: rotate(45deg);
+    font-weight: bold;
+    z-index: 1;
+  }
+  
+  .deal-price-info {
+    margin: 10px 0;
+  }
+  
+  .original-price {
+    text-decoration: line-through;
+    color: #999;
+    font-size: 0.9rem;
+  }
+  
+  .deal-price {
+    color: #ff5722;
+    font-weight: bold;
+    font-size: 1.2rem;
+  }
+  
+  .discount {
+    color: #4caf50;
+    font-weight: bold;
+  }
+  
+  .deal-location-info {
+    margin: 0;
+    padding: 0px;
+    border-top: 0px solid #eee;
+    border-bottom: 0px solid #eee;
+  }
+  
+  .store {
+    color: #2196f3;
+    font-weight: 500;
+    margin: 5px 0;
+  }
+  
+  .location {
+    color: #4caf50;
+    font-weight: 500;
+    margin: 5px 0;
+  }
+  
+  .deal-dates {
+    margin-top: 10px;
+  }
+  
